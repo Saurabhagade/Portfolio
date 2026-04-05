@@ -5,7 +5,6 @@ import Particle from "../Particle";
 import Home2 from "./Home2";
 import Type from "./Type";
 import ProjectsList from "../Projects/ProjectsList";
-import List from "../Projects/List";
 
 function Home() {
   return (
@@ -23,7 +22,7 @@ function Home() {
               </h1>
 
               <h1 className="heading-name">
-                I'M 
+                I'M
                 <strong className="main-name"> SAURABH AGADE</strong>
               </h1>
 
@@ -45,7 +44,6 @@ function Home() {
       </Container>
       <Home2 />
       <ProjectsList />
-      <List />
     </section>
   );
 }

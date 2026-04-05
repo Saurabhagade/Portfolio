@@ -1,5 +1,5 @@
 import React from "react";
-import { Container, Row, Col, Button } from "react-bootstrap";
+import { Container, Row, Col } from "react-bootstrap";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, A11y } from "swiper/modules";
 import { FaGooglePlay, FaApple } from "react-icons/fa";
@@ -9,27 +9,24 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 
-import styles from "./Projects.module.css";
+import styles from "./ProjectsList.module.css";
+import projects from "./projectDataList.json";
+
+const resolveImage = (imagePath) => {
+  if (!imagePath) return "";
+  try {
+    const parts = imagePath.split('ProjectImages/');
+    if (parts.length > 1) {
+      return require(`../../Assets/ProjectImages/${parts[1]}`);
+    }
+    return require(`${imagePath}`);
+  } catch (err) {
+    return "";
+  }
+};
 
 export default function ProjectsList() {
   const navigate = useNavigate();
-
-  const sampleProjects = [
-    {
-      id: "detective-iq",
-      logo:
-        "https://play-lh.googleusercontent.com/NwByB-HJl5P0AJTb1Pe9xsx2UVpbsG-9ro1hiIYKW4EqsPoWwGszLCsS9Ry5WdG5dN1G=w480-h960-rw",
-      title: "Detective IQ",
-      short: "A puzzle-driven detective game with hundreds of brain-teasing cases.",
-      screenshots: [
-        "https://play-lh.googleusercontent.com/fvq-D1OZ8hzPj5fFEzOs6fRpPkTEtzHeUCzEMKzouLMHsS6c7aFCg4_xFFkspURozCTW89X6JRrlHDod_eKv=w1052-h592-rw",
-        "https://play-lh.googleusercontent.com/UW_khQK16PE6F6vgh4Cg-_mynguyLEe62GF_CAfw08dS3sqlbcrEoHiTSBNvtQToiFFFjjg4fLfo1QwjVd4I=w5120-h2880-rw",
-      ],
-      android:
-        "https://play.google.com/store/apps/details?id=com.mindyourlogic.brain.test.logic.puzzle.detective.iq",
-      ios: "",
-    }
-  ];
 
   return (
     <section className={styles.projectsSection}>
@@ -37,9 +34,11 @@ export default function ProjectsList() {
         <Container>
           <Row className="mb-4">
             <Col>
-              <h2 className="section-title">My Projects</h2>
-              <p className="section-sub">
-                A selection of games I've built — click Explore to view details.
+              <h2 className="project-heading">
+                My Recent <strong className="purple">Projects</strong>
+              </h2>
+              <p style={{ color: "rgba(220,190,255,0.7)", marginTop: "8px" }}>
+                A selection of games I've shipped — click <em>Explore</em> to view full details.
               </p>
             </Col>
           </Row>
@@ -47,6 +46,7 @@ export default function ProjectsList() {
           <Row>
             <Col>
               <Swiper
+                className={styles.outerSwiper}
                 modules={[Navigation, Pagination, A11y]}
                 spaceBetween={24}
                 slidesPerView={1}
@@ -54,74 +54,87 @@ export default function ProjectsList() {
                 pagination={{ clickable: true }}
                 breakpoints={{
                   768: { slidesPerView: 2 },
-                  1400: { slidesPerView: 2 }
+                  1400: { slidesPerView: 2 },
                 }}
               >
-                {sampleProjects.map((p) => (
-                  <SwiperSlide key={p.id} className={styles.swiperSlideFix}>
-                    <article className={styles.projectCard}>
-                      <div className={styles.projectCardInner}>
-                        
-                        <div className={styles.projectHeader}>
-                          <img
-                            src={p.logo}
-                            className={styles.projectLogo}
-                            alt={`${p.title} logo`}
-                          />
-                          <div className={styles.projectMeta}>
-                            <h3 className={styles.projectTitle}>{p.title}</h3>
-                            <p className={styles.projectShort}>{p.short}</p>
-                          </div>
-                        </div>
+                {projects.map((p) => {
+                  const logo = resolveImage(p.icon);
+                  const screenshots = [
+                    p.gameDesignAndSystem?.image,
+                    p.technicalImplementation?.image,
+                    p.optimizationAchievements?.image,
+                    p.playerExperienceSystems?.image,
+                    p.monetizationAndAnalytics?.image
+                  ].map(resolveImage).filter(Boolean);
 
-                        <div className={styles.projectScreenshots}>
-                          <Swiper
-                            modules={[Pagination, A11y]}
-                            slidesPerView={1}
-                            pagination={{ clickable: true }}
-                          >
-                            {p.screenshots.map((shot, idx) => (
-                              <SwiperSlide key={idx}>
-                                <div className={styles.screenshotWrapper}>
-                                  <img
-                                    src={shot}
-                                    className={styles.screenshot}
-                                    alt={`${p.title} screenshot ${idx + 1}`}
-                                  />
-                                </div>
-                              </SwiperSlide>
-                            ))}
-                          </Swiper>
-                        </div>
+                  return (
+                    <SwiperSlide key={p.id} className={styles.swiperSlideFix}>
+                      <article className={styles.projectCard}>
+                        <div className={styles.projectCardInner}>
 
-                        <div className={styles.projectFooter}>
-                          <div>
-                            {p.android && (
-                              <a href={p.android} className={styles.storeLink} target="_blank" rel="noreferrer">
-                                <FaGooglePlay size={20} /> Android
-                              </a>
+                          <div className={styles.projectHeader}>
+                            {logo && (
+                              <img
+                                src={logo}
+                                className={styles.projectLogo}
+                                alt={`${p.tittle} logo`}
+                              />
                             )}
-
-                            {p.ios && (
-                              <a href={p.ios} className={styles.storeLink} target="_blank" rel="noreferrer">
-                                <FaApple size={20} /> iOS
-                              </a>
-                            )}
+                            <div className={styles.projectMeta}>
+                              <h3 className={styles.projectTitle}>{p.tittle}</h3>
+                              <p className={styles.projectShort}>{p.sortDescription}</p>
+                            </div>
                           </div>
 
-                          <Button
-                            variant="outline-primary"
-                            size="sm"
-                            onClick={() => navigate(`/project/${p.id}`)}
-                          >
-                            Explore →
-                          </Button>
-                        </div>
+                          {screenshots.length > 0 && (
+                            <div className={styles.projectScreenshots}>
+                              <Swiper
+                                modules={[Pagination, A11y]}
+                                slidesPerView={1}
+                                pagination={{ clickable: true }}
+                              >
+                                {screenshots.map((shot, idx) => (
+                                  <SwiperSlide key={idx}>
+                                    <div className={styles.screenshotWrapper}>
+                                      <img
+                                        src={shot}
+                                        className={styles.screenshot}
+                                        alt={`${p.tittle} screenshot ${idx + 1}`}
+                                      />
+                                    </div>
+                                  </SwiperSlide>
+                                ))}
+                              </Swiper>
+                            </div>
+                          )}
 
-                      </div>
-                    </article>
-                  </SwiperSlide>
-                ))}
+                          <div className={styles.projectFooter}>
+                            <div className={styles.storeLinks}>
+                              {p.playstoreLink && (
+                                <a href={p.playstoreLink} className={styles.storeLink} target="_blank" rel="noreferrer">
+                                  <FaGooglePlay size={14} /> Android
+                                </a>
+                              )}
+                              {p.appstoreLink && (
+                                <a href={p.appstoreLink} className={styles.storeLink} target="_blank" rel="noreferrer">
+                                  <FaApple size={14} /> iOS
+                                </a>
+                              )}
+                            </div>
+
+                            <button
+                              className={styles.exploreBtn}
+                              onClick={() => navigate(`/project/${p.id}`)}
+                            >
+                              Explore →
+                            </button>
+                          </div>
+
+                        </div>
+                      </article>
+                    </SwiperSlide>
+                  );
+                })}
               </Swiper>
             </Col>
           </Row>

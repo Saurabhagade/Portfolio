@@ -1,0 +1,554 @@
+/* =========================================
+   Projects Section — matches portfolio theme
+   ========================================= */
+
+/* ---------- Projects List (home section) ---------- */
+.projectsSection {
+  position: relative;
+  padding-top: 30px;
+  padding-bottom: 60px;
+  background-image: var(--section-background-color);
+}
+
+.projectsContainer {
+  padding: 0 !important;
+}
+
+/* ---------- Swiper overrides ---------- */
+.swiperSlideFix {
+  height: auto !important;
+  padding-bottom: 50px;
+}
+
+/* ---------- Project Card ---------- */
+.projectCard {
+  height: 100%;
+}
+
+.projectCardInner {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(199, 112, 240, 0.25);
+  border-radius: 16px;
+  padding: 20px;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  box-shadow: 0 4px 20px rgba(119, 53, 136, 0.3);
+}
+
+.projectCardInner:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(199, 112, 240, 0.45);
+  border-color: rgba(199, 112, 240, 0.6);
+}
+
+/* ---------- Card Header ---------- */
+.projectHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.projectLogo {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1.5px solid rgba(199, 112, 240, 0.4);
+  box-shadow: 0 0 12px rgba(199, 112, 240, 0.2);
+}
+
+.projectMeta {
+  flex: 1;
+  min-width: 0;
+}
+
+.projectTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #e8ceff;
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+
+.projectShort {
+  font-size: 0.82rem;
+  color: rgba(220, 190, 255, 0.75);
+  margin: 0;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ---------- Screenshots ---------- */
+.projectScreenshots {
+  border-radius: 10px;
+  overflow: hidden;
+  flex: 1;
+}
+
+.screenshotWrapper {
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0c0819;
+}
+
+.screenshot {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------- Card Footer ---------- */
+.projectFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+  border-top: 1px solid rgba(199, 112, 240, 0.15);
+}
+
+.storeLinks {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.storeLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #c770f0 !important;
+  text-decoration: none !important;
+  background: rgba(199, 112, 240, 0.1);
+  border: 1px solid rgba(199, 112, 240, 0.3);
+  border-radius: 20px;
+  padding: 4px 12px;
+  transition: background 0.25s, box-shadow 0.25s;
+}
+
+.storeLink:hover {
+  background: rgba(199, 112, 240, 0.22);
+  box-shadow: 0 0 10px rgba(199, 112, 240, 0.35);
+  color: #d98ff5 !important;
+}
+
+.exploreBtn {
+  font-size: 0.8rem !important;
+  font-weight: 600 !important;
+  color: #fff !important;
+  background: linear-gradient(135deg, #8b2fc9, #c770f0) !important;
+  border: none !important;
+  border-radius: 20px !important;
+  padding: 5px 16px !important;
+  transition: opacity 0.25s, transform 0.2s !important;
+  white-space: nowrap;
+}
+
+.exploreBtn:hover {
+  opacity: 0.88 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(199, 112, 240, 0.5) !important;
+}
+
+
+/* =========================================
+   PROJECT PAGE (full /project route)
+   ========================================= */
+.pageSection {
+  position: relative;
+  min-height: 100vh;
+  padding-top: 100px;
+  padding-bottom: 60px;
+  background-image: var(--section-background-color);
+  color: white;
+}
+
+.pageHeader {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.pageTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.pageTitle span {
+  color: var(--imp-text-color);
+}
+
+.pageSub {
+  font-size: 1rem;
+  color: rgba(220, 190, 255, 0.7);
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* Grid of cards */
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+/* ---------- Grid Card ---------- */
+.gridCard {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(199, 112, 240, 0.25);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  box-shadow: 0 4px 20px rgba(119, 53, 136, 0.25);
+  cursor: pointer;
+}
+
+.gridCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 36px rgba(199, 112, 240, 0.45);
+  border-color: rgba(199, 112, 240, 0.55);
+}
+
+.gridCardImage {
+  position: relative;
+  overflow: hidden;
+  height: 190px;
+}
+
+.gridCardImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gridCard:hover .gridCardImage img {
+  transform: scale(1.05);
+}
+
+.gridCardImageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 50%, rgba(10, 4, 22, 0.85) 100%);
+}
+
+.gridCardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  flex: 1;
+}
+
+.gridCardTop {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.gridCardLogo {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1.5px solid rgba(199, 112, 240, 0.4);
+  flex-shrink: 0;
+  box-shadow: 0 0 10px rgba(199, 112, 240, 0.18);
+}
+
+.gridCardTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #e8ceff;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.gridCardDesc {
+  font-size: 0.83rem;
+  color: rgba(220, 190, 255, 0.72);
+  line-height: 1.6;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.gridCardFooter {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-top: 12px;
+  border-top: 1px solid rgba(199, 112, 240, 0.15);
+}
+
+/* =========================================
+   PROJECT DETAIL PAGE (/project/:id)
+   ========================================= */
+
+.detailSection {
+  position: relative;
+  min-height: 100vh;
+  padding-top: 90px;
+  padding-bottom: 80px;
+  background-image: var(--section-background-color);
+  color: white;
+}
+
+/* Hero */
+.detailHero {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+
+.detailLogo {
+  width: 100px;
+  height: 100px;
+  border-radius: 22px;
+  object-fit: cover;
+  border: 2px solid rgba(199, 112, 240, 0.5);
+  box-shadow: 0 0 24px rgba(199, 112, 240, 0.3);
+  flex-shrink: 0;
+}
+
+.detailHeroInfo {
+  flex: 1;
+  min-width: 220px;
+}
+
+.detailGameTitle {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #e8ceff;
+  margin: 0 0 10px;
+  line-height: 1.2;
+}
+
+.detailDescription {
+  font-size: 0.97rem;
+  color: rgba(220, 190, 255, 0.78);
+  line-height: 1.7;
+  margin: 0 0 16px;
+}
+
+.detailStoreLinks {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.detailStoreBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fff !important;
+  text-decoration: none !important;
+  background: linear-gradient(135deg, #6d20c5, #c770f0);
+  border-radius: 24px;
+  padding: 8px 20px;
+  transition: opacity 0.25s, transform 0.2s, box-shadow 0.25s;
+  box-shadow: 0 4px 14px rgba(199, 112, 240, 0.35);
+}
+
+.detailStoreBtn:hover {
+  opacity: 0.88;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(199, 112, 240, 0.55);
+}
+
+/* Back button */
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #c770f0 !important;
+  text-decoration: none !important;
+  background: rgba(199, 112, 240, 0.08);
+  border: 1px solid rgba(199, 112, 240, 0.3);
+  border-radius: 20px;
+  padding: 6px 16px;
+  margin-bottom: 32px;
+  transition: background 0.25s, box-shadow 0.25s;
+  cursor: pointer;
+}
+
+.backBtn:hover {
+  background: rgba(199, 112, 240, 0.18);
+  box-shadow: 0 0 12px rgba(199, 112, 240, 0.35);
+}
+
+/* Section blocks */
+.detailBlock {
+  margin-bottom: 40px;
+}
+
+.detailBlockTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--imp-text-color);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.detailBlockTitle::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(199, 112, 240, 0.25);
+}
+
+.detailPoints {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.detailPoints li {
+  font-size: 0.9rem;
+  color: rgba(230, 210, 255, 0.85);
+  line-height: 1.65;
+  padding-left: 18px;
+  position: relative;
+}
+
+.detailPoints li::before {
+  content: "▸";
+  color: var(--imp-text-color);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* Detail image inside block */
+.detailBlockImg {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  max-height: 340px;
+  border: 1px solid rgba(199, 112, 240, 0.2);
+  box-shadow: 0 6px 24px rgba(119, 53, 136, 0.3);
+  margin-top: 18px;
+}
+
+/* Glassmorphism card wrapper for each section */
+.detailCard {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(199, 112, 240, 0.2);
+  border-radius: 16px;
+  padding: 28px;
+  transition: border-color 0.3s;
+}
+
+.detailCard:hover {
+  border-color: rgba(199, 112, 240, 0.4);
+}
+
+/* Empty state */
+.emptyState {
+  text-align: center;
+  padding: 80px 20px;
+  color: rgba(220, 190, 255, 0.6);
+}
+
+.emptyState h2 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+  color: #c770f0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pageTitle {
+    font-size: 1.8rem;
+  }
+  .projectsGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .detailGameTitle {
+    font-size: 1.5rem;
+  }
+  .detailLogo {
+    width: 72px;
+    height: 72px;
+  }
+}
+
+/* Swiper navigation override */
+.outerSwiper {
+  position: relative;
+  padding: 0 60px !important;
+}
+
+.outerSwiper > :global(.swiper-button-prev),
+.outerSwiper > :global(.swiper-rtl .swiper-button-next) {
+  left: 5px !important;
+  color: #c770f0 !important;
+  transform: scale(0.85);
+}
+
+.outerSwiper > :global(.swiper-button-next),
+.outerSwiper > :global(.swiper-rtl .swiper-button-prev) {
+  right: 5px !important;
+  color: #c770f0 !important;
+  transform: scale(0.85);
+}
+
+@media (max-width: 768px) {
+  .outerSwiper {
+    padding: 0 40px !important;
+  }
+  .outerSwiper > :global(.swiper-button-prev),
+  .outerSwiper > :global(.swiper-rtl .swiper-button-next) {
+    left: 0px !important;
+    transform: scale(0.7);
+  }
+  .outerSwiper > :global(.swiper-button-next),
+  .outerSwiper > :global(.swiper-rtl .swiper-button-prev) {
+    right: 0px !important;
+    transform: scale(0.7);
+  }
+}
+
+/* Swiper Pagination Override */
+:global(.swiper-pagination-bullet) {
+  background: rgba(199, 112, 240, 0.4) !important;
+  opacity: 1 !important;
+}
+
+:global(.swiper-pagination-bullet-active) {
+  background: #c770f0 !important;
+  box-shadow: 0 0 8px rgba(199, 112, 240, 0.8) !important;
+}

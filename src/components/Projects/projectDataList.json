@@ -1,0 +1,359 @@
+[
+    {
+        "id": "diq-1",
+        "icon": "../../Assets/ProjectImages/diq-1/icon.png",
+        "tittle": "Detective IQ",
+        "playstoreLink": "https://play.google.com/store/apps/details?id=com.mindyourlogic.brain.test.logic.puzzle.detective.iq",
+        "appstoreLink": "",
+        "sortDescription": "Skill-based mobile puzzle game featuring 15+ unique gameplay modes, detective progression, and a full meta-game. Players master different skills, level up through various detective ranks, and engage in side missions for rewards.",
+        "gameDesignAndSystem": {
+            "points": [
+                "Designed and developed 15+ distinct gameplay modes, each based on different cognitive skills (logic, memory, pattern recognition, reaction, etc.).",
+                "Added 4-5 meta side-mission mini-games to expand player engagement and retention.",
+                "Built a detective ranking system where players progress by mastering skills.",
+                "Implemented character customization, allowing players to personalize their detective avatar."
+            ],
+            "image": "../../Assets/ProjectImages/diq-1/img1.webp"
+        },
+        "technicalImplementation": {
+            "points": [
+                "Engineered a scalable skill & scoring system supporting multiple gameplay types under one project.",
+                "Built a smooth multi-gameplay handler to load and transition between 15+ game modes seamlessly.",
+                "Organized 500-800 sprites efficiently with strong asset management and atlas optimization.",
+                "Achieved excellent performance on low-end devices despite heavy content."
+            ],
+            "image": "../../Assets/ProjectImages/diq-1/img2.webp"
+        },
+        "optimizationAchievements": {
+            "points": [
+                "Initial ANR rate: ~4%",
+                "After analysis & optimization: 0.4-0.5%",
+                "Performed deep profiling, async loading, and memory optimizations to drastically improve stability."
+            ],
+            "image": "../../Assets/ProjectImages/diq-1/img3.png"
+        },
+        "playerExperienceSystems": {
+            "points": [
+                "Implemented an in-game player feedback & issue reporting system.",
+                "Each gameplay mode supports dynamic difficulty tuning based on skill mastery.",
+                "Added detective personalities and rank progression for motivation and replayability."
+            ],
+            "image": ""
+        },
+        "monetizationAndAnalytics": {
+            "points": [
+                "Integrated strategic Ad placements without disrupting gameplay flow."
+            ]
+        }
+    },
+    {
+        "id": "diq-2",
+        "icon": "../../Assets/ProjectImages/diq-2/icon.png",
+        "tittle": "Detective IQ 2",
+        "playstoreLink": "https://play.google.com/store/apps/details?id=com.mindyourlogic.brain.test.logic.puzzle.detective.iq2",
+        "appstoreLink": "",
+        "sortDescription": "Narrative-driven puzzle sequel featuring choice-driven story levels where player decisions create branching outcomes. Includes erase-style puzzles, physics missions, and a prison-management meta-game.",
+        "gameDesignAndSystem": {
+            "points": [
+                "Developed choice-driven story levels where player decisions create branching narrative outcomes.",
+                "Designed erase-style puzzles and physics-based missions as core gameplay mechanics.",
+                "Built a prison-management meta-game where players earn resources to upgrade their prison and unlock characters."
+            ],
+            "image": "../../Assets/ProjectImages/diq-2/img1.webp"
+        },
+        "technicalImplementation": {
+            "points": [
+                "Developed the main branch-based choice gameplay system from scratch.",
+                "Integrated multiple gameplay types into one seamless system with smooth transitions."
+            ],
+            "image": "../../Assets/ProjectImages/diq-2/img2.webp"
+        },
+        "optimizationAchievements": {
+            "points": [],
+            "image": "../../Assets/ProjectImages/diq-2/img3.webp"
+        },
+        "playerExperienceSystems": {
+            "points": [
+                "Branching story outcomes ensure high replayability and player agency.",
+                "Meta-game progression keeps players engaged between puzzle sessions."
+            ],
+            "image": ""
+        },
+        "monetizationAndAnalytics": {
+            "points": []
+        }
+    },
+    {
+        "id": "diq-3",
+        "icon": "../../Assets/ProjectImages/diq-3/icon.png",
+        "tittle": "Detective IQ 3",
+        "playstoreLink": "https://play.google.com/store/apps/details?id=com.mindyourlogic.brain.test.logic.puzzle.detective.iq3",
+        "appstoreLink": "",
+        "sortDescription": "Third installment in the Detective IQ series, integrating three core mechanics—Erase, Draw, and Two-Option Story—into a cohesive detective experience. Led the project as Team Lead.",
+        "gameDesignAndSystem": {
+            "points": [
+                "Integrated three distinct core mechanics: Erase, Draw, and Two-Option Story gameplay.",
+                "Designed cohesive gameplay architecture that unifies multiple mechanics under a single detective experience.",
+                "Led the prototyping phase to validate mechanics before full production."
+            ],
+            "image": "../../Assets/ProjectImages/diq-3/img1.webp"
+        },
+        "technicalImplementation": {
+            "points": [
+                "Designed gameplay architecture and set coding standards for the team.",
+                "Conducted regular code reviews to ensure code quality and consistency.",
+                "Mentored team members during the development process."
+            ],
+            "image": "../../Assets/ProjectImages/diq-3/img2.webp"
+        },
+        "optimizationAchievements": {
+            "points": [],
+            "image": ""
+        },
+        "playerExperienceSystems": {
+            "points": [
+                "Variety of mechanics (Erase, Draw, Two-Option Story) ensures diverse and engaging player experiences.",
+                "Detective narrative ties all gameplay modes together for a cohesive feel."
+            ],
+            "image": ""
+        },
+        "monetizationAndAnalytics": {
+            "points": []
+        }
+    },
+    {
+        "id": "emoji-iq",
+        "icon": "../../Assets/ProjectImages/emoji-iq/icon.png",
+        "tittle": "Emoji IQ: Emoji Puzzle Game",
+        "playstoreLink": "https://play.google.com/store/apps/details?id=com.mindyourlogic.brain.test.logic.puzzle.emoji.iq",
+        "appstoreLink": "",
+        "sortDescription": "A solo-developed emoji-based puzzle game managing the entire lifecycle from initial prototyping and design to final deployment, focused on smooth low-latency gameplay and small app size.",
+        "gameDesignAndSystem": {
+            "points": [
+                "Managed the entire game development lifecycle as sole developer: prototyping, design, development, and deployment.",
+                "Developed quick functional prototypes for market validation.",
+                "Designed emoji-based puzzle mechanics for broad audience appeal."
+            ],
+            "image": "../../Assets/ProjectImages/emoji-iq/img1.webp"
+        },
+        "technicalImplementation": {
+            "points": [
+                "Applied optimization techniques to achieve high performance on low-end Android devices.",
+                "Maintained a small application size to maximize device compatibility and install rates.",
+                "Ensured smooth, low-latency gameplay experience across a wide range of devices."
+            ],
+            "image": "../../Assets/ProjectImages/emoji-iq/img2.webp"
+        },
+        "optimizationAchievements": {
+            "points": [
+                "Optimized app size to support a wide range of Android devices.",
+                "Achieved smooth, low-latency performance on low-end hardware."
+            ],
+            "image": ""
+        },
+        "playerExperienceSystems": {
+            "points": [
+                "Emoji-themed puzzles are universally accessible and visually engaging.",
+                "Designed for quick play sessions suitable for casual gamers."
+            ],
+            "image": ""
+        },
+        "monetizationAndAnalytics": {
+            "points": []
+        }
+    },
+    {
+        "id": "brain-games",
+        "icon": "../../Assets/ProjectImages/brain-games/icon.png",
+        "tittle": "10+ Brain Games: Test Your IQ",
+        "playstoreLink": "https://play.google.com/store/apps/details?id=com.mindyourlogic.offline.puzzle.brain.games",
+        "appstoreLink": "",
+        "sortDescription": "A collection of 10+ brain games for IQ testing. Served as Mentor and Guide for two interns over a 6-month internship on this project.",
+        "gameDesignAndSystem": {
+            "points": [
+                "Planned overall game flow and architecture for a multi-game collection.",
+                "Supervised and guided two interns throughout the 6-month development internship.",
+                "Designed the project structure to support 10+ distinct brain game types."
+            ],
+            "image": "../../Assets/ProjectImages/brain-games/img1.webp"
+        },
+        "technicalImplementation": {
+            "points": [
+                "Performed regular code reviews to ensure quality and adherence to standards.",
+                "Provided technical guidance and mentorship to the development team.",
+                "Planned scalable architecture to accommodate multiple game modes."
+            ],
+            "image": "../../Assets/ProjectImages/brain-games/img2.webp"
+        },
+        "optimizationAchievements": {
+            "points": [],
+            "image": ""
+        },
+        "playerExperienceSystems": {
+            "points": [
+                "Variety of 10+ brain games ensures broad appeal and high replayability.",
+                "Offline gameplay support allows users to play anywhere without internet."
+            ],
+            "image": ""
+        },
+        "monetizationAndAnalytics": {
+            "points": []
+        }
+    },
+    {
+        "id": "pizza-iq",
+        "icon": "../../Assets/ProjectImages/pizza-iq/icon.png",
+        "tittle": "Pizza IQ: Brain Games",
+        "playstoreLink": "https://play.google.com/store/apps/details?id=com.mindyourlogic.unbox.pizza.brain.teaser.logic.puzzle",
+        "appstoreLink": "",
+        "sortDescription": "A logic puzzle game inspired by 'Brain Out,' featuring a large variety of creative and challenging puzzle levels. Built from scratch as sole developer.",
+        "gameDesignAndSystem": {
+            "points": [
+                "Designed a large variety of creative logic puzzle levels inspired by the 'Brain Out' genre.",
+                "Built the entire project from scratch as the sole developer.",
+                "Focused on out-of-the-box thinking puzzles to challenge players' creativity."
+            ],
+            "image": "../../Assets/ProjectImages/pizza-iq/img1.png"
+        },
+        "technicalImplementation": {
+            "points": [
+                "Developed all core gameplay systems and level logic from the ground up.",
+                "Implemented diverse puzzle types within a unified game framework."
+            ],
+            "image": ""
+        },
+        "optimizationAchievements": {
+            "points": [],
+            "image": ""
+        },
+        "playerExperienceSystems": {
+            "points": [
+                "High variety of puzzle types ensures players encounter fresh challenges regularly.",
+                "Pizza-themed branding provides a fun and lighthearted player experience."
+            ],
+            "image": ""
+        },
+        "monetizationAndAnalytics": {
+            "points": []
+        }
+    },
+    {
+        "id": "checkmate-puzzles",
+        "icon": "../../Assets/ProjectImages/checkmate-puzzles/icon.png",
+        "tittle": "Checkmate Puzzles - King Hunt",
+        "playstoreLink": "https://play.google.com/store/apps/details?id=com.mindyourlogic.chess.checkmate.puzzle.game",
+        "appstoreLink": "",
+        "sortDescription": "A massive collection of 15,000+ chess checkmate puzzles built from scratch as solo developer, with an automated Python & Unity-based testing pipeline to validate all levels.",
+        "gameDesignAndSystem": {
+            "points": [
+                "Designed and built a collection of 15,000+ checkmate puzzles from scratch.",
+                "Created a progression system for players to work through thousands of chess challenges.",
+                "Developed the puzzle generation and curation pipeline to ensure puzzle variety and correctness."
+            ],
+            "image": "../../Assets/ProjectImages/checkmate-puzzles/img1.webp"
+        },
+        "technicalImplementation": {
+            "points": [
+                "Built an automated chess-playing tester using Python and Unity to validate thousands of levels for correctness.",
+                "Developed custom tooling to automate level validation at scale.",
+                "Integrated Python scripts with Unity to form a robust QA pipeline."
+            ],
+            "image": ""
+        },
+        "optimizationAchievements": {
+            "points": [
+                "Automated testing pipeline validated 15,000+ puzzles efficiently, eliminating manual QA overhead.",
+                "Python & Unity integration enabled rapid level validation and iteration."
+            ],
+            "image": ""
+        },
+        "playerExperienceSystems": {
+            "points": [
+                "15,000+ unique puzzles provide virtually unlimited chess challenge content.",
+                "Puzzle difficulty progression helps players grow from beginner to advanced skill levels."
+            ],
+            "image": ""
+        },
+        "monetizationAndAnalytics": {
+            "points": []
+        }
+    },
+    {
+        "id": "save-detectives",
+        "icon": "../../Assets/ProjectImages/save-detectives/icon.png",
+        "tittle": "Save Detectives: Brain Puzzles",
+        "playstoreLink": "https://play.google.com/store/apps/details?id=com.mindyourlogic.draw.game.save.dog.brain.puzzle",
+        "appstoreLink": "",
+        "sortDescription": "A brain puzzle game featuring three distinct gameplay mechanics: Cut the Rope, Save from Bees, and Pull the Pin. Developed collaboratively with a team, featuring a meta-system with multiple bee types.",
+        "gameDesignAndSystem": {
+            "points": [
+                "Designed three distinct gameplay mechanics: Cut the Rope, Save from Bees, and Pull the Pin.",
+                "Built a meta-system featuring multiple bee types, each with unique behaviors and interactions.",
+                "Developed the game as part of a collaborative team effort."
+            ],
+            "image": "../../Assets/ProjectImages/save-detectives/img1.png"
+        },
+        "technicalImplementation": {
+            "points": [
+                "Implemented physics and interaction logic for three separate gameplay mechanics.",
+                "Developed unique AI behaviors for multiple bee enemy types in the meta-system.",
+                "Collaborated with team members to integrate all mechanics into a cohesive product."
+            ],
+            "image": ""
+        },
+        "optimizationAchievements": {
+            "points": [],
+            "image": ""
+        },
+        "playerExperienceSystems": {
+            "points": [
+                "Three distinct mechanical systems keep gameplay fresh and varied.",
+                "Multiple bee types with unique behaviors add strategic depth to the meta-game.",
+                "Detective theme ties the puzzle mechanics to a coherent narrative context."
+            ],
+            "image": ""
+        },
+        "monetizationAndAnalytics": {
+            "points": []
+        }
+    },
+    {
+        "id": "bees-attack",
+        "icon": "../../Assets/ProjectImages/bees-attack/icon.png",
+        "tittle": "Bees Attack: Draw to Save",
+        "playstoreLink": "https://play.google.com/store/apps/details?id=com.mindyourlogic.save.bees.dog.puzzle.hard.logic",
+        "appstoreLink": "",
+        "sortDescription": "An engaging puzzle game where players draw strategic shapes to protect the main character from oncoming bee attacks. Built around shape-based protection and strategic drawing logic.",
+        "gameDesignAndSystem": {
+            "points": [
+                "Designed the core draw-to-protect mechanic where players draw shapes to shield the character.",
+                "Developed strategic drawing logic that evaluates player-drawn shapes for effectiveness.",
+                "Created a progression of bee attack patterns to increase challenge over time."
+            ],
+            "image": ""
+        },
+        "technicalImplementation": {
+            "points": [
+                "Implemented real-time shape recognition and collision logic for drawn shapes.",
+                "Developed bee attack AI with varied movement and attack patterns.",
+                "Engineered the drawing system to feel responsive and intuitive on touch screens."
+            ],
+            "image": ""
+        },
+        "optimizationAchievements": {
+            "points": [],
+            "image": ""
+        },
+        "playerExperienceSystems": {
+            "points": [
+                "Unique draw-to-protect mechanic offers a fresh and creative gameplay experience.",
+                "Strategic depth encourages players to think about shape placement and timing.",
+                "Escalating bee attack patterns ensure increasing difficulty and challenge."
+            ],
+            "image": ""
+        },
+        "monetizationAndAnalytics": {
+            "points": []
+        }
+    }
+]
